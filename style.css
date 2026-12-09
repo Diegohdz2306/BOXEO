@@ -1,37 +1,207 @@
-/* Estilos de la página personal y las tarjetas del ejemplo. */
+/* Estilos generales */
 body {
-    background-color: #f7f7f7;
+    background: #f7f7f7;
     color: #282828;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-.card {
-    border: 1px solid #dedede;
-    border-radius: 0.5rem;
+section {
+    margin: 2.5rem 0;
+    scroll-margin-top: 1rem;
 }
 
-.card img.img-fluid {
+section > h2 {
+    margin-bottom: 1rem;
+    color: #273e75;
+    font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+/* Portada */
+.portada {
+    padding: clamp(2.5rem, 7vw, 5rem) 1rem;
+    border-radius: 1rem;
+    background: #252832;
+    color: white;
+}
+
+.portada h1 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+}
+
+/* Carrusel */
+#carrusel {
+    overflow: hidden;
+    border-radius: 0.75rem;
+    background: #17191f;
+}
+
+#carrusel img {
+    display: block;
     width: 100%;
-    max-height: 190px;
+    height: clamp(230px, 45vw, 540px);
+    object-fit: contain;
+}
+
+.carousel-caption h2 {
+    display: inline-block;
+    margin: 0;
+    padding: 0.35rem 0.9rem;
+    border-radius: 0.4rem;
+    background: rgb(0 0 0 / 72%);
+    color: white;
+    font-size: clamp(1rem, 3vw, 1.6rem);
+}
+
+/* Tarjetas de gustos */
+.card {
+    overflow: hidden;
+    border-radius: 0.75rem;
+}
+
+#gustos .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.imagen-tarjeta {
+    width: 100%;
+    height: 180px;
     object-fit: cover;
 }
 
-.testimonial-card {
+/* Tienda */
+.producto > img {
+    width: 100%;
+    height: 210px;
+    padding: 1rem;
+    object-fit: contain;
+}
+
+.producto.seleccionado {
+    border-color: #198754;
+    box-shadow: 0 0 0 1px #198754;
+}
+
+.precio {
+    color: #176b45;
+    font-weight: 700;
+}
+
+.acciones-producto {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.estado-producto {
+    min-height: 1.5rem;
+    margin: 0.6rem 0 0;
+    font-size: 0.9rem;
+}
+
+/* Testimonios */
+.testimonio {
+    align-items: center;
+    padding: 1.5rem 1rem;
     text-align: center;
 }
 
-.testimonial-photo {
-    width: 170px;
-    height: 170px;
-    max-width: 100%;
+.testimonio img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 1rem;
     border-radius: 50%;
     object-fit: cover;
 }
 
-#testimonios {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
+.testimonio p {
+    margin-bottom: 0;
 }
 
-#testimonios > p {
-    color: #666;
+/* Pestañas, tabla y formulario */
+.tab-content {
+    padding: 1rem;
+    border: 1px solid #dee2e6;
+    border-top: 0;
+    background: white;
+}
+
+.table thead th {
+    background: #28354d;
+    color: white;
+}
+
+.formulario {
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid #dce0e5;
+    border-radius: 0.75rem;
+    background: white;
+}
+
+.formulario legend {
+    float: none;
+    width: auto;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+#resultado {
+    margin: 0;
+}
+
+#resultado:not(:empty) {
+    margin-top: 1rem;
+    padding: 0.85rem 1rem;
+    border-left: 4px solid #198754;
+    background: #e9f6ef;
+    color: #155437;
+}
+
+/* Pie de página */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.75rem;
+    background: #252832;
+    color: white;
+}
+
+.redes-sociales {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.redes-sociales a {
+    color: white;
+    font-size: 1.35rem;
+}
+
+.redes-sociales a:hover,
+.redes-sociales a:focus-visible {
+    color: #ffc107;
+}
+
+@media (max-width: 575px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
 }
